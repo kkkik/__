@@ -1,5 +1,7 @@
 # مختارات التلاوات
 
+[مختارات القرّاء الجدد والقدامى](Reciters) · [تحميل 20 مقطعًا بصيغة MP3](https://github.com/kkkik/__/archive/refs/heads/Reciters.zip)
+
 [تحميل تلاوات القرّاء الأربعة المئة الجديدة](https://github.com/kkkik/__/archive/refs/heads/Shorts-100.zip) · [تصفّح المجلدات والفهرس](Shorts-100)
 
 # تلاوات الشيخ عبد الباسط عبد الصمد
