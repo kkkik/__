@@ -1,5 +1,7 @@
 # مختارات التلاوات
 
+[تلاوات خاشعة • 150 مقطعًا](Khushu-150) · [تحميل الدفعة MP3](https://github.com/kkkik/__/archive/refs/heads/Khushu-150.zip)
+
 [خمسون تلاوة جديدة](Tilawat-50) · [تحميل الخمسين MP3](https://github.com/kkkik/__/archive/refs/heads/Tilawat-50.zip) · [فهرس الموقع](tracks.json)
 
 [مختارات القرّاء الجدد والقدامى](Reciters) · [تحميل 25 مقطعًا بصيغة MP3](https://github.com/kkkik/__/archive/refs/heads/Reciters.zip)
