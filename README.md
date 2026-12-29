@@ -1,5 +1,7 @@
 # مختارات التلاوات
 
+[تلاوات رائجة • 150 مقطعًا](Voices-150) · [تحميل الدفعة MP3](https://github.com/kkkik/__/archive/refs/heads/Voices-150.zip)
+
 [خشوع ونوادر عبد الباسط](Basit-20) · [تحميل التلاوات العشرين](https://github.com/kkkik/__/archive/refs/heads/Basit-20.zip)
 
 [تلاوات خاشعة • 150 مقطعًا](Khushu-150) · [تحميل الدفعة MP3](https://github.com/kkkik/__/archive/refs/heads/Khushu-150.zip)
