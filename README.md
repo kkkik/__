@@ -1,5 +1,7 @@
 # مختارات التلاوات
 
+[مرئيات التلاوة • 200 مقطع](Videos) · [فهرس الفيديو](videos.json) · [تنزيل المرئيات MP4](https://github.com/kkkik/__/archive/refs/heads/Videos-200.zip)
+
 [تلاوات رائجة • 150 مقطعًا](Voices-150) · [تحميل الدفعة MP3](https://github.com/kkkik/__/archive/refs/heads/Voices-150.zip)
 
 [خشوع ونوادر عبد الباسط](Basit-20) · [تحميل التلاوات العشرين](https://github.com/kkkik/__/archive/refs/heads/Basit-20.zip)
