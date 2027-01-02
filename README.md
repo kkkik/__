@@ -1,5 +1,7 @@
 # مختارات التلاوات
 
+[تلاوات مرئية مطوّلة • 100 ملف MP4](Long-100) · [فهرس الموقع](long-videos.json) · [تنزيل المجموعة](https://github.com/kkkik/__/archive/refs/heads/Long-100.zip)
+
 [555 تلاوة جديدة • 405 صوتيات و150 مرئية](Tilawat-555) · [تنزيل الدفعة](https://github.com/kkkik/__/archive/refs/heads/Tilawat-555.zip) · [فهرس الصوتيات](tracks.json) · [فهرس المرئيات](videos.json)
 
 [مرئيات التلاوة • 200 مقطع](Videos) · [فهرس الفيديو](videos.json) · [تنزيل المرئيات MP4](https://github.com/kkkik/__/archive/refs/heads/Videos-200.zip)
